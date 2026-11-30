@@ -1,0 +1,106 @@
+{
+  "program": "accountancy",
+  "programName": "Undergraduate Accountancy",
+  "source": "MRE Entry-Level Roles & Skills Intelligence (27 October 2026)",
+  "sourceURL": "https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit",
+  "planAnchor": "job-search-plan",
+  "planSelect": "accountancyPlanTarget",
+  "roles": [
+    {
+      "id": "accountancy-1",
+      "title": "External Audit / Assurance Intern",
+      "codes": "[J09]",
+      "hard": "GAAP; audit assertions; Excel; tie-outs; audit evidence; basic analytics.",
+      "soft": "Integrity; follow-through; professional writing.",
+      "evidence": "Produce bank-to-ledger reconciliation and short exceptions memo.",
+      "eligibility": "Accounting track; specific CPA educational timeline is a common gate; Crowe sample lists local conditions.",
+      "stage": "internship",
+      "builderKey": "audit",
+      "planValue": "path-audit"
+    },
+    {
+      "id": "accountancy-2",
+      "title": "Tax Intern",
+      "codes": "[J10]",
+      "hard": "Federal tax concepts; returns; research databases; Excel calculations.",
+      "soft": "Careful reading; client service; time management.",
+      "evidence": "Write a cited tax-research note and calculation with assumptions.",
+      "eligibility": "Accounting/tax coursework; sample Crowe pathway considers CPA plans and educational progression.",
+      "stage": "internship",
+      "builderKey": "tax",
+      "planValue": "path-tax"
+    },
+    {
+      "id": "accountancy-3",
+      "title": "Internal Audit / SOX Controls Intern",
+      "codes": "[J11]",
+      "hard": "Process narratives; controls; test-of-design and test-of-operation; Excel.",
+      "soft": "Skepticism; interviews; clear documentation.",
+      "evidence": "Create a process map, risk-control matrix and sample control testing sheet.",
+      "eligibility": "Foundational accounting/control understanding; data analysis and reporting helpful.",
+      "stage": "internship",
+      "builderKey": "risk",
+      "planValue": "path-risk"
+    },
+    {
+      "id": "accountancy-4",
+      "title": "Technology Risk / IT Assurance Intern",
+      "codes": "[J12]",
+      "hard": "IT general controls; access/change management; data/Excel; cyber-risk fundamentals.",
+      "soft": "Client communication; structured troubleshooting.",
+      "evidence": "Explain a failed access-control test, remediation and business risk in plain language.",
+      "eligibility": "EY sample lists degree/GPA conditions and interest in CPA/CISA/other credentials depending role.",
+      "stage": "internship",
+      "builderKey": "systems",
+      "planValue": "path-systems"
+    },
+    {
+      "id": "accountancy-5",
+      "title": "Audit / Tax Associate, Greater Carolinas",
+      "codes": "[J13]",
+      "hard": "Audit workpapers or return prep; GAAP/tax; Excel; client-facing analysis.",
+      "soft": "Accountability; ethics; curiosity; responsiveness.",
+      "evidence": "Prepare dual stories: complex reconciliation + client service under deadline.",
+      "eligibility": "CLA sample explicitly recruits for Charlotte, Raleigh and Winston-Salem; check credential/course criteria.",
+      "stage": "full-time",
+      "builderKey": "audit",
+      "planValue": "path-audit"
+    },
+    {
+      "id": "accountancy-6",
+      "title": "Audit / Assurance Associate",
+      "codes": "[J14, J15]",
+      "hard": "Financial reporting; evidence evaluation; documentation; analytical review.",
+      "soft": "Teamwork; client communication; diligence.",
+      "evidence": "Discuss audit assertions, materiality and an exception you escalated.",
+      "eligibility": "KPMG/BDO 2027 new-graduate tracks; verify graduation windows and CPA eligibility by practice/location.",
+      "stage": "full-time",
+      "builderKey": "audit",
+      "planValue": "path-audit"
+    },
+    {
+      "id": "accountancy-7",
+      "title": "Tax Associate / Specialty Tax Analyst",
+      "codes": "[J14]",
+      "hard": "Return prep; tax research; Excel; documentation; statutory interpretation.",
+      "soft": "Explain complex rules; quality control; collaboration.",
+      "evidence": "Show a concise tax issue memo and review/validation checklist.",
+      "eligibility": "KPMG 2027 campus tax associates span service lines; some specialties explicitly need a JD, others do not.",
+      "stage": "full-time",
+      "builderKey": "tax",
+      "planValue": "path-tax"
+    },
+    {
+      "id": "accountancy-8",
+      "title": "Technology Risk Assurance Associate",
+      "codes": "[J15, J14]",
+      "hard": "ITGCs; controls documentation; data analytics; systems literacy.",
+      "soft": "Client facilitation; stakeholder questioning; risk framing.",
+      "evidence": "Run a walkthrough for privileged-access control and produce remediation slide.",
+      "eligibility": "BDO/KPMG 2027 technology assurance listings; certifications/degree mix vary.",
+      "stage": "full-time",
+      "builderKey": "systems",
+      "planValue": "path-systems"
+    }
+  ]
+}
