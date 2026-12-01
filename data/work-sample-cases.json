@@ -1,0 +1,231 @@
+{
+  "program": "accountancy",
+  "status": "All cases and KPI records are illustrative, fictional and not live employer data",
+  "reviewed": "2026-11-30",
+  "cases": {
+    "accountancy-1": {
+      "problem": "Fictional case: Year-end bank versus ledger discrepancy.",
+      "deliverable": "Reconciliation workpaper and exceptions memo",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Unreconciled items",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 9
+        },
+        {
+          "name": "Reconciliation completion",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        },
+        {
+          "name": "Documentation coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        }
+      ]
+    },
+    "accountancy-2": {
+      "problem": "Fictional case: Uncertain expense treatment on a fictional tax return.",
+      "deliverable": "Sourced tax memo and calculation review checklist",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Transactions reviewed",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 65
+        },
+        {
+          "name": "Unresolved questions",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Source coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        }
+      ]
+    },
+    "accountancy-3": {
+      "problem": "Fictional case: Purchase approvals not consistently documented.",
+      "deliverable": "Process walkthrough, controls matrix and testing sheet",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Controls tested",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Open exceptions",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 10
+        },
+        {
+          "name": "Evidence traceability",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        }
+      ]
+    },
+    "accountancy-4": {
+      "problem": "Fictional case: Improper IT system-access permissions.",
+      "deliverable": "Privileged-access test and remediation note",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Access exceptions",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 10
+        },
+        {
+          "name": "Control coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        },
+        {
+          "name": "Remediation completion",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        }
+      ]
+    },
+    "accountancy-5": {
+      "problem": "Fictional case: Overlapping audit and tax client deliverables.",
+      "deliverable": "Reconciliation and tax preparation quality pack",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Workpapers reviewed",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 65
+        },
+        {
+          "name": "Unresolved requests",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 8
+        },
+        {
+          "name": "Documentation coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        }
+      ]
+    },
+    "accountancy-6": {
+      "problem": "Fictional case: Revenue cutoff support conflicts with recorded dates.",
+      "deliverable": "Audit assertion analysis and escalation memo",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Audit sample coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        },
+        {
+          "name": "Open exceptions",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 10
+        },
+        {
+          "name": "Evidence traceability",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        }
+      ]
+    },
+    "accountancy-7": {
+      "problem": "Fictional case: Subsidiary tax treatments are inconsistent.",
+      "deliverable": "Cited specialty tax memo and calculation checks",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Tax positions verified",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 68
+        },
+        {
+          "name": "Review exceptions",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 10
+        },
+        {
+          "name": "Calculation checks",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "accountancy-8": {
+      "problem": "Fictional case: System changes lack evidence of review.",
+      "deliverable": "ITGC controls matrix and remediation slides",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "ITGC testing completion",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        },
+        {
+          "name": "Access risks",
+          "unit": "count",
+          "direction": "down",
+          "target": 1,
+          "start": 8
+        },
+        {
+          "name": "Documentation coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        }
+      ]
+    }
+  }
+}
